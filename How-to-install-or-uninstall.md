@@ -25,14 +25,14 @@
 # Linux
 ```bash
 # Install:
-curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/install-ghacu-linux.sh | bash
+curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/bash/install-ghacu-linux.sh | bash
 # Uninstall:
-curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/uninstall-ghacu-linux.sh | bash
+curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/bash/uninstall-ghacu-linux.sh | bash
 ```
 # MacOS
 ```bash
 # Install
-curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/install-ghacu-osx.sh | bash
+curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/bash/install-ghacu-osx.sh | bash
 # Uninstall
-curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/uninstall-ghacu-osx.sh | bash
+curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/bash/uninstall-ghacu-osx.sh | bash
 ```
