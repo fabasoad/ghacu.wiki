@@ -22,30 +22,18 @@ Basically installer is a common way of installing applications on Windows. So yo
 # Using script
 This approach is good for automation purposes. You can use it in you GitHub Actions or any other CI. What this script does it actually downloads the latest version of `ghacu` and make it available for usage in any place on the machine. You can use either `powershell` or `bash` version (both of them do the same work).
 ## Windows x86
-### Powershell
 ```powershell
-iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/pwsh/install-ghacu-winx86.ps1'))
+iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/install-ghacu-winx86.ps1'))
 ```
 ## Windows x64
-### Powershell
 ```powershell
-iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/pwsh/install-ghacu-winx64.ps1'))
+iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/install-ghacu-winx64.ps1'))
 ```
 ## MacOS
-### Bash
 ```bash
-curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/bash/install-ghacu-osx.sh | bash
-```
-### Powershell
-```powershell
-iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/pwsh/install-ghacu-osx.ps1'))
+curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/install-ghacu-osx.sh | bash
 ```
 ## Linux
-### Bash
 ```bash
-curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/bash/install-ghacu-osx.sh | bash
-```
-### Powershell
-```powershell
-iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/pwsh/install-ghacu-linux.ps1'))
+curl https://raw.githubusercontent.com/fabasoad/ghacu/main/scripts/install-ghacu-osx.sh | bash
 ```
