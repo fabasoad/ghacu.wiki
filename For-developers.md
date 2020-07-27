@@ -15,7 +15,7 @@ pwsh ./build.ps1
 2. Increase version.
 3. Run the following command (bash):
 ```bash
-docker run --rm -i -v "$PWD:/work" amake/innosetup inno/ghacu-win-{x64|x86}.iss
+docker run --env GHACU_VERSION=$GHACU_VERSION --rm -i -v "$PWD:/work" amake/innosetup inno/ghacu-win-{x64|x86}.iss
 ```
 > Please take a look at [this](https://gist.github.com/amake/3e7194e5e61d0e1850bba144797fd797) page for more details.
 #### Windows
